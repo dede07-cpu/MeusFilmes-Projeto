@@ -9,12 +9,12 @@ Projeto desenvolvido para a disciplina de Desenvolvimento Web. O objetivo é um 
 * **Backend Simulado:** JSON Server
 * **Integração:** Axios
 
-## ⚙️ Como rodar o projeto
+
 
 Siga os passos abaixo para testar o sistema no seu computador:
 
-### 1. Clonar o repositório
+
 Abra o terminal e digite:
 ```bash
-git clone [https://github.com/SEU-USUARIO/MeusFilmes-Projeto.git](https://github.com/SEU-USUARIO/MeusFilmes-Projeto.git)
+git clone (https://github.com/dede07-cpu/MeusFilmes-Projeto.git)
 cd MeusFilmes-Projeto
