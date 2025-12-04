@@ -1,0 +1,22 @@
+{
+  "filmes": [
+    {
+      "id": "1",
+      "titulo": "Inception",
+      "genero": "Ficção Científica",
+      "ano": 2010
+    },
+    {
+      "id": "2",
+      "titulo": "Breaking Bad",
+      "genero": "Drama",
+      "ano": 2008
+    },
+    {
+      "id": "aaad",
+      "titulo": "Five Nights at Freddy's - O Pesadelo Sem Fim",
+      "genero": "Terror/mistério",
+      "ano": 2023
+    }
+  ]
+}
