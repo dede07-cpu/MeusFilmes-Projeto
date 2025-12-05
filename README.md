@@ -17,4 +17,5 @@ Siga os passos abaixo para testar o sistema no seu computador:
 Abra o terminal e digite:
 ```bash
 git clone (https://github.com/dede07-cpu/MeusFilmes-Projeto.git)
+(https://drive.google.com/file/d/1f-A798G1_4EVGKLaOldF8v9Lvt13E5RA/view?usp=sharing)
 cd MeusFilmes-Projeto
